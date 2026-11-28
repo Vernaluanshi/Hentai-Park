@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/images/banner.svg" alt="HentaiPark · 18+" width="100%"></p>
 
-<p align="center"><strong>成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>
+<p align="center"><strong>聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>
 
 <p align="center">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>
 
